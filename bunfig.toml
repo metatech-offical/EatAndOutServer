@@ -1,0 +1,9 @@
+[install]
+auto = true
+
+[run]
+preload = ["./src/config/env.ts"]
+
+[test]
+coverage = true
+coverageDir = "./coverage"
